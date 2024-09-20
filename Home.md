@@ -18,7 +18,7 @@ Sivut on oltava `MARKDOWN `kiellellä. Niiden tietotyyppi `.md` perustuu erikois
 `:` | Emoji| `SHIFT` + `.` | Emojit ja merkit | Kaksoispiste | Colon |
 ` | Koodi| `SHIFT` + `´` + `SPACE`| Harmaa koronnus | Välilyönti | Space |
 
-
+Kun tarvitaan pidempi koodilohko se tehdään kirjoittamalla 3 back tick -merkkiä ja niiden perään ohjelmointikielen nimi. Kun koodilohko päättyy, sen perään tulee taas 3 back tick - merkkiä.
 
 
 
