@@ -8,10 +8,10 @@ Sivut on oltava MARKDOWN kiellellä. Niiden tietotyyppi `.md` perustuu erikoisme
 | Tagi | käyttötarkoitus | Näppäinkomento |
 |---|---|---|
 `#` | Otsikko | `SHFT `+ `3` |
+`**` | Lihavointi| `SHFT` + `'` |
 `#` | Otsikko | `SHFT `+ `3` |
 `#` | Otsikko | `SHFT `+ `3` |
 `#` | Otsikko | `SHFT `+ `3` |
-
 
 
 
