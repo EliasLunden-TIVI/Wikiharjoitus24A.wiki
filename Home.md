@@ -7,12 +7,12 @@ Sivut on oltava `MARKDOWN `kiellellä. Niiden tietotyyppi `.md` perustuu erikois
 
 ### Tärkeimmän tagit ilmenevät seuraavasta taulukosta:
 
-| Tagi | käyttötarkoitus | Näppäinkomento |
-|---|---|---|
-`#` | Otsikko | `SHIFT` + `3` |
-`*` | Luettelo| `SHIFT` + `'` |
-`X.` | NUM luottelo| `NUM` + `.` + `SPACE` |
-`**` | Lihavointi| `SHIFT` + `'` `X2` |
+| Tagi | käyttötarkoitus | Näppäinkomento | Tarkoitus | Suomi | Englanti | 
+|---|---|---|---|---|---|
+`#` | Otsikko | `SHIFT` + `3` |  | `Risuaita `| `Hash `|
+`*` | Luettelo| `SHIFT` + `'` | Tiedon luette| `Asteriksi`|`Star`|
+`X.` | NUM luottelo| `NUM` + `.` + `SPACE` | Numero ja piste | Number and a dot |
+`**` | Lihavointi| `SHIFT` + `'` `X2` | 
 `_` | Kursivointi| `SHIFT` + `-` |
 `>` | Kursivointi| `SHIFT` + `<` |
 `:` | Emoji| `SHIFT` + `.` |
