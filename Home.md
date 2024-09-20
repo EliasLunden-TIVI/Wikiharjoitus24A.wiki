@@ -7,11 +7,12 @@ Sivut on oltava MARKDOWN kiellellä. Niiden tietotyyppi `.md` perustuu erikoisme
 
 | Tagi | käyttötarkoitus | Näppäinkomento |
 |---|---|---|
-`#` | Otsikko | `SHFT `+ `3` |
-`**` | Lihavointi| `SHFT` + `'` |
-`_` | Kursivointi| `SHFT `+ `-` |
-`#` | Otsikko | `SHFT `+ `3` |
-`#` | Otsikko | `SHFT `+ `3` |
+`#` | Otsikko | `SHIFT `+ `3` |
+`*` | Luettelo| `SHIFT `+ `'` |
+`**` | Lihavointi| `SHIFT` + `'` |
+`_` | Kursivointi| `SHIFT `+ `-` |
+`` | Otsikko | `` + `3` |
+`#` | Otsikko | `SHIFT `+ `3` |
 
 
 
