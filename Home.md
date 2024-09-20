@@ -11,12 +11,12 @@ Sivut on oltava `MARKDOWN `kiellellä. Niiden tietotyyppi `.md` perustuu erikois
 |---|---|---|---|---|---|
 `#` | Otsikko | `SHIFT` + `3` |  | `Risuaita `| `Hash `|
 `*` | Luettelo| `SHIFT` + `'` | Tiedon luette| `Asteriksi`|`Star`|
-`X.` | NUM luottelo| `NUM` + `.` + `SPACE` | Numero ja piste | Number and a dot |
-`**` | Lihavointi| `SHIFT` + `'` `X2` | 
-`_` | Kursivointi| `SHIFT` + `-` |
-`>` | Kursivointi| `SHIFT` + `<` |
-`:` | Emoji| `SHIFT` + `.` |
-` | Koodi| `SHIFT` + `´` + `SPACE `|
+`X.` | NUM luottelo| `NUM` + `.` + `SPACE` | `Numero ja piste` | `Number and a dot` |
+`**` | Lihavointi| `SHIFT` + `'` `X2` | `Kaksois Asteriksi` | `Double star`|
+`_` | Kursivointi| `SHIFT` + `-` | Alaviiva | Underline |
+`>` | Kursivointi| `SHIFT` + `<` | Oikea kulmasulku | Right angle bracket | 
+`:` | Emoji| `SHIFT` + `.` | Kaksoispiste | Colon |
+` | Koodi| `SHIFT` + `´` + `SPACE `| Välilyönti | Space |
 
 
 
