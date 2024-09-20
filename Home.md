@@ -1,5 +1,5 @@
 
-🥇 
+🥇 We are the champions 🥇 
 
 # Tämä on otsikko
 
@@ -14,6 +14,7 @@ Sivut on oltava MARKDOWN kiellellä. Niiden tietotyyppi `.md` perustuu erikoisme
 `_` | Kursivointi| `SHIFT` + `-` |
 `>` | Kursivointi| `SHIFT` + `<` |
 `:` | Emoji| `SHIFT` + `.` |
+``` | Koodi| `SHIFT` + `´` + `SPACE `|
 
 
 
