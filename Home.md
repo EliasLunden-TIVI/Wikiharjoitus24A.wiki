@@ -9,10 +9,9 @@ Sivut on oltava MARKDOWN kiellellä. Niiden tietotyyppi `.md` perustuu erikoisme
 |---|---|---|
 `#` | Otsikko | `SHIFT `+ `3` |
 `*` | Luettelo| `SHIFT `+ `'` |
-`**` | Lihavointi| `SHIFT` + `'` |
+`**` | Lihavointi| `SHIFT` + `'` `X2` |
 `_` | Kursivointi| `SHIFT `+ `-` |
-`` | Otsikko | `` + `3` |
-`#` | Otsikko | `SHIFT `+ `3` |
+
 
 
 
