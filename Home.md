@@ -13,6 +13,7 @@ Sivut on oltava MARKDOWN kiellellä. Niiden tietotyyppi `.md` perustuu erikoisme
 `**` | Lihavointi| `SHIFT` + `'` `X2` |
 `_` | Kursivointi| `SHIFT` + `-` |
 `>` | Kursivointi| `SHIFT` + `<` |
+`:` | Emoji| `SHIFT` + `.` |
 
 
 
