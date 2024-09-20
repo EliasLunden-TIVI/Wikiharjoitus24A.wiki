@@ -14,7 +14,7 @@ Sivut on oltava MARKDOWN kiellellä. Niiden tietotyyppi `.md` perustuu erikoisme
 `_` | Kursivointi| `SHIFT` + `-` |
 `>` | Kursivointi| `SHIFT` + `<` |
 `:` | Emoji| `SHIFT` + `.` |
-`_`_` | Koodi| `SHIFT` + `´` + `SPACE `|
+` | Koodi| `SHIFT` + `´` + `SPACE `|
 
 
 
