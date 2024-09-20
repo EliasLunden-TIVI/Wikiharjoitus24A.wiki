@@ -9,8 +9,9 @@ Sivut on oltava `MARKDOWN `kiellellä. Niiden tietotyyppi `.md` perustuu erikois
 
 | Tagi | käyttötarkoitus | Näppäinkomento | Tarkoitus | Suomi | Englanti | 
 |---|---|---|---|---|---|
-`#` | Otsikko | `SHIFT` + `3` |  | `Risuaita `| `Hash `|
-`*` | Luettelo| `SHIFT` + `'` | Tiedon luette| `Asteriksi`|`Star`|
+`#` | Otsikko | `SHIFT` + `3` | 
+ | `Risuaita `| `Hash `|
+`*` | Luettelo| `SHIFT` + `'` | Tiedon luetteleminen | `Asteriksi`|`Star`|
 `X.` | NUM luottelo| `NUM` + `.` + `SPACE`| Numerollinen luottelo | `Numero ja piste` | `Number and a dot` |
 `**` | Lihavointi| `SHIFT` + `'` `X2` | Tekstin lihavointi / korostus | `Kaksois Asteriksi` | `Double star`|
 `_` | Kursivointi| `SHIFT` + `-` | Alleviivaa tekstin | Alaviiva | Underline |
@@ -18,8 +19,20 @@ Sivut on oltava `MARKDOWN `kiellellä. Niiden tietotyyppi `.md` perustuu erikois
 `:` | Emoji| `SHIFT` + `.` | Emojit ja merkit | Kaksoispiste | Colon |
 ` | Koodi| `SHIFT` + `´` + `SPACE`| Harmaa koronnus | Välilyönti | Space |
 
-Kun tarvitaan pidempi koodilohko se tehdään kirjoittamalla 3 back tick -merkkiä ja niiden perään ohjelmointikielen nimi. Kun koodilohko päättyy, sen perään tulee taas 3 back tick - merkkiä.
+Kun tarvitaan pidempi koodilohko se tehdään kirjoittamalla 3 back tick -merkkiä ja niiden perään ohjelmointikielen nimi. Kun koodilohko päättyy, sen perään tulee taas 3 back tick - merkkiä. Seuraavassa esimerkissä on `Python-koodia` 
 
+```python
+
+Kello = 1600 # Aika ilmoitetaan muodossa 0000 / 1200 / 1600
+
+if Kello >= 0000 and Kello < 1200:
+    print("Hyvää huomenta!")
+if Kello >= 1200 and Kello < 1800:
+    print("Hyvää päivää!")
+if Kello >= 1800 and Kello < 2400:
+    print("Hyvää iltaa!") 
+
+```
 
 
 
