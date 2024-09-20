@@ -1,0 +1,19 @@
+
+
+
+# Tämä on otsikko
+
+Sivut on oltava MARKDOWN kiellellä. Niiden tietotyyppi `.md` perustuu erikoismerkkien käyttämiseen tekstin muotoiluun. Tärkeimmän tagit ilmenevät seuraavasta taulukosta: > > >
+
+| Tagi | käyttötarkoitus | Näppäinkomento |
+|---|---|---|
+`#` | Otsikko | `SHFT `+ `3` |
+`#` | Otsikko | `SHFT `+ `3` |
+
+
+
+
+
+
+
+[Hassu video](https://www.bing.com/ck/a?!&&p=f76b575e9799f8a8JmltdHM9MTcyNjcwNDAwMCZpZ3VpZD0yOWM0YWZlZi04NjE2LTY2MDktMjlkOC1iYjE5ODczZTY3ZWYmaW5zaWQ9NTE1NQ&ptn=3&ver=2&hsh=3&fclid=29c4afef-8616-6609-29d8-bb19873e67ef&u=a1L3ZpZGVvcy9zZWFyY2g_cT1uZXZlcitnb25uYStnaXZlK3lvdSt1cCZxcHZ0PW5ldmVyK2dvbm5hK2dpdmUreW91K3VwJkZPUk09VkRSRQ&ntb=1)
