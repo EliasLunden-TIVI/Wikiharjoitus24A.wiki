@@ -1,9 +1,9 @@
 
 🥇 We are the champions 🥇 
 
-# Tämä on otsikko
+# MARKDOWN
 
-Sivut on oltava MARKDOWN kiellellä. Niiden tietotyyppi `.md` perustuu erikoismerkkien käyttämiseen tekstin muotoiluun. Tärkeimmän tagit ilmenevät seuraavasta taulukosta: > > >
+Sivut on oltava `MARKDOWN `kiellellä. Niiden tietotyyppi `.md` perustuu erikoismerkkien käyttämiseen tekstin muotoiluun. Tärkeimmän tagit ilmenevät seuraavasta taulukosta: > > >
 
 | Tagi | käyttötarkoitus | Näppäinkomento |
 |---|---|---|
