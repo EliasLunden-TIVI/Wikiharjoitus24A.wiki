@@ -9,6 +9,8 @@ Sivut on oltava MARKDOWN kiellellä. Niiden tietotyyppi `.md` perustuu erikoisme
 |---|---|---|
 `#` | Otsikko | `SHFT `+ `3` |
 `#` | Otsikko | `SHFT `+ `3` |
+`#` | Otsikko | `SHFT `+ `3` |
+`#` | Otsikko | `SHFT `+ `3` |
 
 
 
