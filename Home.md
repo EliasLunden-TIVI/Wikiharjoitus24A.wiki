@@ -5,7 +5,7 @@
 
 Sivut on oltava `MARKDOWN `kiellellä. Niiden tietotyyppi `.md` perustuu erikoismerkkien käyttämiseen tekstin muotoiluun. 
 
-### Tärkeimmän tagit ilmenevät seuraavasta taulukosta:
+### Tärkeimmän tagit taulukko:
 
 | Tagi | käyttötarkoitus | Näppäinkomento | Tarkoitus | Suomi | Englanti | 
 |---|---|---|---|---|---|
